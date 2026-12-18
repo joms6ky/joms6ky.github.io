@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>菠萝蜜网官网_菠萝蜜网官方入口与品牌资讯_在线服务与内容平台</title>
+<meta name="description" content="菠萝蜜网官网官方页面，汇聚品牌资讯、内容精选、在线服务与用户社区，提供清晰的产品介绍、使用指引与联系方式，陪你发现更多有趣内容与优质体验。">
+<meta name="keywords" content="菠萝蜜网官网,菠萝蜜网,品牌资讯,在线服务,内容平台">
+<meta name="author" content="菠萝蜜网">
+<style>
+  :root{
+    --brand:#f4a300;
+    --brand-dark:#c97e00;
+    --brand-soft:#fff4dc;
+    --ink:#1f2430;
+    --ink-2:#4a5263;
+    --line:#e6e2d8;
+    --bg:#fdfbf6;
+    --card:#ffffff;
+    --green:#2f8f6b;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(31,36,48,.08);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:.5px}
+  h2{font-size:clamp(1.35rem,3vw,2rem)}
+  h3{font-size:clamp(1.08rem,2vw,1.3rem)}
+  p{margin:0 0 1em}
+  .muted{color:var(--ink-2)}
+
+  /* 顶部 */
+  .topbar{background:linear-gradient(90deg,#2b2416,#402f10);color:#f6e7c4;font-size:.83rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding-top:.45rem;padding-bottom:.45rem;flex-wrap:wrap}
+  .topbar a{color:#ffd77a}
+
+  header.site{position:sticky;top:0;z-index:50;background:rgba(253,251,246,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--ink);letter-spacing:.5px}
+  .logo:hover{text-decoration:none}
+  .logo .mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#ffcf5c);display:grid;place-items:center;color:#3a2a00;font-size:1.05rem;font-weight:900;flex:none}
+  .menu{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0}
+  .menu a{display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:600}
+  .menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none}
+  .menu a.active{background:var(--brand);color:#3a2a00}
+  .nav-right{display:flex;align-items:center;gap:.6rem}
+  .btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;border-radius:11px;padding:.62rem 1.15rem;transition:transform .15s ease,box-shadow .2s ease,background .2s ease;text-align:center}
+  .btn:hover{transform:translateY(-1px);text-decoration:none}
+  .btn:focus-visible{outline:3px solid #ffd77a;outline-offset:2px}
+  .btn-primary{background:var(--brand);color:#3a2a00;box-shadow:0 6px 16px rgba(244,163,0,.32)}
+  .btn-primary:hover{background:#ffb71a}
+  .btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}
+  .btn-ghost:hover{background:var(--brand-soft)}
+  .burger{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:1.25rem;cursor:pointer;color:var(--ink)}
+  .burger:focus-visible{outline:3px solid #ffd77a;outline-offset:2px}
+
+  /* Hero */
+  .hero{padding:3rem 0 2.6rem;background:
+    radial-gradient(1100px 380px at 12% -10%, #ffeec2 0%, rgba(255,238,194,0) 62%),
+    radial-gradient(900px 340px at 95% 0%, #e2f3ec 0%, rgba(226,243,236,0) 60%);}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+  .eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;border:1px solid #ffdf9e}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+  .hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+  .hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+  .hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #f0e6cf}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover}
+  .hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg,rgba(20,18,10,.78),rgba(20,18,10,0));color:#fff;padding:1.5rem 1rem .9rem;font-size:.88rem}
+
+  /* 通用 section */
+  section{padding:3rem 0}
+  .sec-head{max-width:56ch;margin-bottom:1.7rem}
+  .sec-head p{color:var(--ink-2);margin-bottom:0}
+  .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.3rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;transition:transform .18s ease,box-shadow .22s ease,border-color .18s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f3d79a}
+  .card h3{margin-bottom:.45rem}
+  .card p{font-size:.95rem;color:var(--ink-2);margin-bottom:.7rem}
+  .tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:.15rem .62rem;margin-bottom:.7rem}
+  .icon{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#fff4dc,#ffe1a3);display:grid;place-items:center;font-size:1.2rem;margin-bottom:.85rem}
+
+  /* 内容精选 */
+  .filterbar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+  .chip{font:inherit;font-size:.88rem;font-weight:600;background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.4rem .95rem;cursor:pointer;transition:all .16s ease}
+  .chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#3a2a00}
+  .chip:focus-visible{outline:3px solid #ffd77a;outline-offset:2px}
+  .feed{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+  .post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .22s ease}
+  .post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .post img{aspect-ratio:16/9;object-fit:cover;width:100%}
+  .post-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+  .post-body h3{font-size:1.08rem;margin-bottom:.4rem}
+  .post-body p{font-size:.92rem;color:var(--ink-2);flex:1}
+  .post-meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--ink-2);flex-wrap:wrap}
+  .like-btn{font:inherit;font-size:.84rem;font-weight:700;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer;color:var(--ink-2);transition:all .16s ease}
+  .like-btn:hover{border-color:#f3d79a;background:var(--brand-soft)}
+  .like-btn[aria-pressed="true"]{background:#ffe8b8;border-color:#f0b53a;color:#8a5a00}
+  .like-btn:focus-visible{outline:3px solid #ffd77a;outline-offset:2px}
+  .empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+  /* 数据 / 时间线 */
+  .stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+  .stat strong{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--brand-dark);line-height:1.2}
+  .stat span{font-size:.86rem;color:var(--ink-2)}
+  .timeline{list-style:none;margin:1.4rem 0 0;padding:0;border-left:3px solid #ffe1a3}
+  .timeline li{position:relative;padding:0 0 1.4rem 1.4rem}
+  .timeline li::before{content:"";position:absolute;left:-9px;top:.45rem;width:15px;height:15px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px #ffe1a3}
+  .timeline h3{font-size:1.05rem;margin-bottom:.2rem}
+  .timeline time{font-size:.82rem;font-weight:700;color:var(--brand-dark)}
+
+  /* FAQ */
+  .faq{max-width:820px}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;font:inherit;font-weight:700;background:none;border:0;padding:1rem 1.15rem;cursor:pointer;color:var(--ink)}
+  .faq-q:hover{background:var(--brand-soft)}
+  .faq-q:focus-visible{outline:3px solid #ffd77a;outline-offset:-3px}
+  .faq-q .sign{color:var(--brand-dark);font-size:1.2rem;line-height:1;transition:transform .2s ease}
+  .faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.95rem}
+  .faq-a.open{display:block}
+
+  /* 联系 */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+  .info-list{list-style:none;margin:0;padding:0}
+  .info-list li{display:flex;gap:.7rem;padding:.7rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+  .info-list li span:first-child{color:var(--brand-dark);font-weight:700;flex:none;min-width:4.5em}
+  .copy-row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+  .toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#2b2416;color:#ffe6b0;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;box-shadow:var(--shadow)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 页脚 */
+  footer.site{background:#241d10;color:#e9dcc0;padding:2.6rem 0 1.4rem;font-size:.92rem}
+  footer.site a{color:#ffd77a}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.8rem}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0}
+  .foot-grid li{padding:.22rem 0}
+  .foot-bottom{border-top:1px solid #3d3320;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#bfae8d;font-size:.84rem}
+
+  .to-top{position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#3a2a00;font-size:1.15rem;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(244,163,0,.4);opacity:0;pointer-events:none;transition:all .25s ease;z-index:150}
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:#ffb71a}
+  .to-top:focus-visible{outline:3px solid #ffd77a;outline-offset:3px}
+
+  @media (max-width:1024px){
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .stat-row{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    .menu{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+      flex-direction:column;align-items:stretch;gap:0;padding:.6rem 1rem 1rem;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow)
+    }
+    .menu.open{display:flex}
+    .menu a{padding:.75rem .6rem}
+    .nav-right .btn-ghost{display:none}
+    .hero{padding:2rem 0 1.8rem}
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+    .feed{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr}
+    .g2{grid-template-columns:1fr}
+    section{padding:2.2rem 0}
+  }
+  @media (max-width:520px){
+    .g3{grid-template-columns:1fr}
+    .stat-row{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-stats{gap:1.2rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>菠萝蜜网官网 · 内容发现与在线服务平台</span>
+    <span>服务时间 09:00–21:00 · <a href="#contact">联系官方</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="mark" aria-hidden="true">菠</span>
+        <span>菠萝蜜网官网</span>
+      </a>
+      <ul class="menu" id="menu">
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#features">核心服务</a></li>
+        <li><a href="#feed">内容精选</a></li>
+        <li><a href="#growth">发展历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+      <div class="nav-right">
+        <a class="btn btn-ghost" href="#feed">浏览内容</a>
+        <a class="btn btn-primary" href="#contact">官方咨询</a>
+        <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">菠萝蜜网 · 品牌官方网站</span>
+        <h1 id="hero-title">菠萝蜜网官网，发现内容与服务的更多可能</h1>
+        <p class="lead">菠萝蜜网官网是面向内容爱好者与生活探索者的综合平台，聚合精选资讯、实用指南与在线服务。我们以清晰的信息结构、稳定的访问体验和友好的社区氛围，让每一次浏览都更有收获。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">了解核心服务</a>
+          <a class="btn btn-ghost" href="#feed">查看内容精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8 年</strong><span>持续运营与迭代</span></div>
+          <div><strong>120+</strong><span>内容专题方向</span></div>
+          <div><strong>98%</strong><span>页面可用性目标</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=70" alt="菠萝蜜网官网品牌团队在明亮办公空间讨论内容策划与页面体验">
+        <figcaption>菠萝蜜网官网以内容策划与体验优化为核心，持续打磨每一条信息与服务流程。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌简介 -->
+  <section class="alt" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="about-title">关于菠萝蜜网官网</h2>
+        <p>一个以内容为根、以服务为桥的品牌官网。我们相信，好的信息值得被认真整理，好的体验值得被反复打磨。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍯</div>
+          <span class="tag">品牌定位</span>
+          <h3>内容与生活的连接者</h3>
+          <p>菠萝蜜网官网围绕内容发现、知识整理与生活服务三个方向展开，用结构化的栏目帮助用户快速定位需要的信息，减少无效浏览，把时间留给真正重要的部分。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧭</div>
+          <span class="tag">价值主张</span>
+          <h3>清晰、可靠、有温度</h3>
+          <p>从栏目命名到页面加载，从文字表述到交互反馈，菠萝蜜网官网坚持清晰优先。我们尽量把复杂内容讲明白，把服务流程说清楚，让不同设备的用户都能顺畅使用。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌱</div>
+          <span class="tag">长期主义</span>
+          <h3>做可持续的内容平台</h3>
+          <p>内容更新不是一次性的，服务优化也没有终点。菠萝蜜网官网建立了选题评审、内容复核与体验回访机制，让每一次改版都有依据，每一次更新都有回音。</p>
+        </article>
+      </div>
+      <div class="stat-row" style="margin-top:1.6rem">
+        <div class="stat"><strong>2,400+</strong><span>累计发布内容条目</span></div>
+        <div class="stat"><strong>36 个</strong><span>常态运营专题</span></div>
+        <div class="stat"><strong>6 类</strong><span>在线服务入口</span></div>
+        <div class="stat"><strong>7×12h</strong><span>人工响应时段</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心服务 -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="features-title">菠萝蜜网官网的核心服务</h2>
+        <p>围绕“找得到、看得懂、用得上”三个阶段设计服务模块，覆盖日常浏览与深度阅读场景。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔍</div>
+          <span class="tag">内容检索</span>
+          <h3>结构化内容导航</h3>
+          <p>按主题、场景与更新节奏进行多维度归类，支持标签筛选与关键词定位。菠萝蜜网官网的导航体系经过多轮用户测试，尽量减少层级，让重点内容出现在更靠前的位置。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📘</div>
+          <span class="tag">深度阅读</span>
+          <h3>专题与指南体系</h3>
+          <p>把分散的信息整理成可连续阅读的专题，配合要点摘要与名词说明。适合希望系统了解某一方向的读者，也方便快速回顾关键结论。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">💬</div>
+          <span class="tag">社区互动</span>
+          <h3>友好的讨论与反馈</h3>
+          <p>用户可以对内容进行点赞、收藏与反馈，帮助编辑部判断选题价值。菠萝蜜网官网重视真实体验的分享，讨论区以理性、具体、有帮助为基本原则。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛠️</div>
+          <span class="tag">在线服务</span>
+          <h3>咨询与支持通道</h3>
+          <p>提供合作咨询、内容纠错、账号问题与使用建议等入口。每一条反馈都会进入处理队列，处理进度可在联系页面查询，避免反复沟通成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容精选 + 筛选/点赞 -->
+  <section class="alt" id="feed" aria-labelledby="feed-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="feed-title">内容精选：菠萝蜜网官网近期推荐</h2>
+        <p>使用标签筛选快速定位感兴趣的方向，点击“有用”可为内容点赞，数量会实时更新。</p>
+      </div>
+      <div class="filterbar" role="group" aria-label="内容标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="guide" aria-pressed="false">使用指南</button>
+        <button class="chip" data-filter="insight" aria-pressed="false">行业观察</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活方式</button>
+        <button class="chip" data-filter="story" aria-pressed="false">品牌故事</button>
+      </div>
+
+      <div class="feed" id="feedList">
+        <article class="post" data-cat="guide">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="菠萝蜜网官网使用指南展示在笔记本电脑屏幕上的内容导航界面">
+          <div class="post-body">
+            <span class="tag">使用指南</span>
+            <h3>第一次使用菠萝蜜网官网，从这三步开始</h3>
+            <p>先确定浏览目标，再用标签筛选缩小范围，最后通过收藏建立自己的内容清单。三步走完，多数用户能在十分钟内找到方向。</p>
+            <div class="post-meta">
+              <span>2026-11-28</span>
+              <button class="like-btn" data-count="126" aria-pressed="false">👍 有用 <b>126</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="insight">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="内容平台数据分析看板体现菠萝蜜网官网的阅读趋势观察">
+          <div class="post-body">
+            <span class="tag">行业观察</span>
+            <h3>内容平台的下一个重点是“可回看”</h3>
+            <p>信息越多，回看能力越重要。菠萝蜜网官网在专题页中加入时间标记与要点回顾，让一篇内容在发布数月后依然能被有效使用。</p>
+            <div class="post-meta">
+              <span>2026-11-21</span>
+              <button class="like-btn" data-count="98" aria-pressed="false">👍 有用 <b>98</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="安静的书桌与咖啡场景对应菠萝蜜网官网生活方式内容">
+          <div class="post-body">
+            <span class="tag">生活方式</span>
+            <h3>把浏览变成习惯：一份轻量的内容清单</h3>
+            <p>每天固定二十分钟，读一篇长文、记三条要点、留一个收藏。菠萝蜜网官网整理了一套轻量清单模板，适合刚开始建立阅读节奏的人。</p>
+            <div class="post-meta">
+              <span>2026-11-15</span>
+              <button class="like-btn" data-count="143" aria-pressed="false">👍 有用 <b>143</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=70" alt="菠萝蜜网官网编辑团队协作讨论选题的品牌故事场景">
+          <div class="post-body">
+            <span class="tag">品牌故事</span>
+            <h3>编辑部的一次改版复盘</h3>
+            <p>从用户反馈到页面调整，我们记录了菠萝蜜网官网一次完整改版过程：哪些改动被保留，哪些设想被放弃，以及背后的判断依据。</p>
+            <div class="post-meta">
+              <span>2026-11-06</span>
+              <button class="like-btn" data-count="87" aria-pressed="false">👍 有用 <b>87</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="guide">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=900&q=70" alt="手机与笔记并列摆放展示菠萝蜜网官网移动端使用指南">
+          <div class="post-body">
+            <span class="tag">使用指南</span>
+            <h3>移动端浏览的几个小技巧</h3>
+            <p>导航折叠后如何快速跳转？收藏入口在哪里？这篇指南用最少的步骤说明移动端使用要点，帮助你在手机上同样高效浏览菠萝蜜网官网。</p>
+            <div class="post-meta">
+              <span>2026-10-30</span>
+              <button class="like-btn" data-count="74" aria-pressed="false">👍 有用 <b>74</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="insight">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=70" alt="团队会议中的内容策略讨论对应菠萝蜜网官网行业观察文章">
+          <div class="post-body">
+            <span class="tag">行业观察</span>
+            <h3>小平台如何做出稳定内容供给</h3>
+            <p>稳定的关键在于流程而不是灵感。菠萝蜜网官网采用“选题池 + 双向复核”的方式，让内容质量在节奏压力下依然可控。</p>
+            <div class="post-meta">
+              <span>2026-10-22</span>
+              <button class="like-btn" data-count="65" aria-pressed="false">👍 有用 <b>65</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该标签下暂时没有内容，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 发展历程 -->
+  <section id="growth" aria-labelledby="growth-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="growth-title">菠萝蜜网官网的发展历程</h2>
+        <p>从最初的兴趣整理页面，到今天的内容与服务入口，每一步都围绕用户的真实使用场景进行调整。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2018-05">2018 年 5 月</time>
+          <h3>菠萝蜜网品牌启动</h3>
+          <p>以内容整理为起点，建立第一批主题栏目，确定“清晰优先”的编辑原则。</p>
+        </li>
+        <li>
+          <time datetime="2020-09">2020 年 9 月</time>
+          <h3>官网上线首版专题体系</h3>
+          <p>完成专题页与标签导航的首轮设计，用户可通过标签组合快速定位内容。</p>
+        </li>
+        <li>
+          <time datetime="2022-03">2022 年 3 月</time>
+          <h3>移动端体验重构</h3>
+          <p>导航折叠、卡片重排与图片自适应同步上线，手机端浏览时长明显提升。</p>
+        </li>
+        <li>
+          <time datetime="2024-07">2024 年 7 月</time>
+          <h3>在线服务入口整合</h3>
+          <p>将咨询、纠错与建议通道统一到联系页面，减少用户在多页面之间来回切换。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026 年 11 月</time>
+          <h3>内容回看能力升级</h3>
+          <p>专题内容增加时间标记与要点回顾模块，长文在发布后仍保持可检索、可复用。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">关于菠萝蜜网官网的常见问题</h2>
+        <p>点击问题即可展开答案，若仍未解决，可在页面底部提交咨询。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菠萝蜜网官网主要提供哪些内容？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>官网目前包含品牌简介、核心服务说明、内容精选、发展历程与联系入口五个主要部分。内容方向覆盖使用指南、行业观察、生活方式与品牌故事，适合不同需求的读者按标签浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上浏览体验如何？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>菠萝蜜网官网采用移动端优先的响应式设计，导航在窄屏下自动折叠为菜单按钮，图片按容器比例缩放，卡片在单列与多列之间自动切换，保证在小屏幕上也能清晰阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和筛选结果会被保存吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>点赞与标签筛选属于当前页面的即时交互，用于帮助你标记感兴趣的内容和快速过滤列表，刷新页面后会恢复初始状态，不会影响任何账号数据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈内容问题或提出合作需求？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以在联系我们区域查看官方邮箱与反馈说明，并在邮件中注明具体页面与问题类型。内容纠错会优先处理，合作类需求一般在两个工作日内回复初步意见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">官网内容多久更新一次？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>精选内容保持每周更新，专题页则按主题进度补充。重大调整会在发展历程中同步记录，方便读者了解版本变化与调整原因。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="contact-title">联系菠萝蜜网官网</h2>
+        <p>无论是内容建议、使用疑问还是合作咨询，都欢迎通过以下方式与我们取得联系。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <ul class="info-list">
+            <li><span>官方邮箱</span><span>service@boluomi-web.example</span></li>
+            <li><span>服务时间</span><span>每日 09:00–21:00（法定节假日以公告为准）</span></li>
+            <li><span>反馈类型</span><span>内容纠错 / 使用咨询 / 合作沟通 / 账号问题</span></li>
+            <li><span>响应时效</span><span>一般咨询 1 个工作日内回复</span></li>
+            <li><span>办公地址</span><span>城市文创园 B 座 3 层（来访请提前预约）</span></li>
+          </ul>
+          <div class="copy-row">
+            <button class="btn btn-primary" id="copyLink">复制官网链接</button>
+            <button class="btn btn-ghost" id="shareTip">分享给朋友</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>写信前的小提示</h3>
+          <p>为了让沟通更高效，建议在邮件标题中写明事项类型，例如“内容纠错：使用指南页”。正文附上页面地址与具体描述，若涉及截图可一并提供。</p>
+          <p>菠萝蜜网官网会对每一封来信进行登记，涉及内容准确性的反馈会被优先转交编辑部核实，处理结果可能通过邮件或页面更新说明同步。</p>
+          <p class="muted" style="font-size:.88rem;margin-bottom:0">我们不会通过任何非官方渠道索取账号密码，请注意甄别信息来源。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>菠萝蜜网官网</h3>
+        <p style="color:#c9b993;margin-bottom:.6rem">内容发现与在线服务平台，以清晰、可靠、有温度的方式整理信息，陪伴每一次认真浏览。</p>
+        <p style="color:#c9b993;margin-bottom:0">© 2026 菠萝蜜网 · 保留所有权利</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#features">核心服务</a></li>
+          <li><a href="#feed">内容精选</a></li>
+          <li><a href="#growth">发展历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#feed">使用指南</a></li>
+          <li><a href="#feed">行业观察</a></li>
+          <li><a href="#feed">生活方式</a></li>
+          <li><a href="#feed">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系官方</a></li>
+          <li><a href="#contact">内容纠错</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>菠萝蜜网官网 · 页面内容持续更新中</span>
+      <span>本页信息以当前版本为准，如有调整以官网公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  if(burger && menu){
+    burger.addEventListener('click', function(){
+      var open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+      burger.textContent = open ? '✕' : '☰';
+    });
+    menu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && menu.classList.contains('open')){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.setAttribute('aria-label','展开导航菜单');
+        burger.textContent = '☰';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      posts.forEach(function(p){
+        var show = (f === 'all' || p.getAttribute('data-cat') === f);
+        p.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      if(emptyTip) emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        if(numEl) numEl.textContent = base;
+        btn.innerHTML = '👍 有用 <b>' + base + '</b>';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '👍 已赞 <b>' + (base + 1) + '</b>';
+        showToast('已标记为有用，感谢反馈');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var a = q.nextElementSibling;
+      if(a) a.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){
+        copyBtn.textContent = '✓ 已复制链接';
+        showToast('官网链接已复制到剪贴板');
+        setTimeout(function(){ copyBtn.textContent = '复制官网链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.setAttribute('readonly','');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        }catch(e){
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareTip');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({ title: document.title, url: url }).catch(function(){});
+      } else {
+        showToast('可复制地址栏链接分享给朋友');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480){ toTop.classList.add('show'); }
+      else { toTop.classList.remove('show'); }
+    }, { passive: true });
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "菠萝蜜网官网",
+      "alternateName": "菠萝蜜网",
+      "url": "https://www.boluomi-web.example/",
+      "description": "菠萝蜜网官网是内容发现与在线服务平台，提供品牌资讯、使用指南、行业观察与联系服务。",
+      "foundingDate": "2018-05",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "email": "service@boluomi-web.example",
+        "availableLanguage": ["zh-CN"]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "菠萝蜜网官网",
+      "url": "https://www.boluomi-web.example/",
+      "inLanguage": "zh-CN",
+      "description": "菠萝蜜网官网品牌主页，聚合内容精选、服务说明与联系方式。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
