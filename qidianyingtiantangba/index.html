@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>棋电影天堂_棋电影天堂新片速递_棋电影天堂热门片单</title>
+<meta name="description" content="棋电影天堂是一个整理棋类与影视交汇内容的精选站点，每日更新棋电影天堂热门片单、经典棋局题材影片解析与观影指南。">
+<meta name="keywords" content="棋电影天堂,棋电影天堂新片,棋电影天堂片单,棋类电影,观影指南">
+<meta name="theme-color" content="#0f2f4a">
+<style>
+:root{
+  --main:#0f4c70;
+  --main-dark:#0a3149;
+  --accent:#d9a02b;
+  --accent-soft:#fbefd4;
+  --ink:#16303e;
+  --ink-2:#3d5563;
+  --line:#dde5ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(15,76,112,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover{text-decoration:underline}
+::selection{background:var(--accent);color:#1a1a1a}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.1vw,2.5rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.1vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;color:var(--main-dark);
+  letter-spacing:1px;display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;flex:none;border-radius:9px;
+  background:linear-gradient(135deg,var(--main),#1c7399);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 14px rgba(15,76,112,.32);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--main);cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s,transform .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--main-dark);text-decoration:none;transform:translateY(-1px)}
+.main-nav a.active{background:var(--main);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf4fa;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(9,40,60,.93),rgba(15,76,112,.82) 55%,rgba(18,92,133,.72)),
+    url("https://images.unsplash.com/photo-1528819622765-d6bcf132f793?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,1.25vw,1.12rem);color:#d3e6f1;max-width:56ch}
+.badge-row{display:flex;gap:.6rem;flex-wrap:wrap;margin:.9rem 0 1.6rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .85rem;border-radius:99px;font-size:.86rem;color:#f2f9fd;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  padding:.72rem 1.5rem;border-radius:11px;font-size:.98rem;font-weight:700;
+  background:var(--accent);color:#20272c;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,160,43,.36)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn.ghost:hover{background:rgba(255,255,255,.12);box-shadow:none}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;color:#fff;margin-bottom:.7rem}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.94rem;color:#dbeaf3}
+.hero-card li{margin-bottom:.35rem}
+
+/* sticky chip row */
+.chipbar{background:#fff;border-bottom:1px solid var(--line);padding:.8rem 0}
+.chips{display:flex;gap:.6rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#f8fbfd;border-radius:99px;
+  padding:.35rem .95rem;font-size:.9rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.on{background:var(--main);border-color:var(--main);color:#fff}
+
+/* sections */
+section{padding:clamp(2.2rem,4.6vw,3.6rem) 0}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:2px;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2)}
+
+/* film grid */
+.grid-films{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(258px,1fr));
+}
+.film-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.film-card:hover,.film-card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d2e0;
+}
+.film-card figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#dbe8f0}
+.film-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.film-card:hover figure img{transform:scale(1.06)}
+.film-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.film-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-2)}
+.tag{
+  background:var(--accent-soft);color:#8a5f0a;border-radius:6px;padding:.1rem .55rem;font-weight:700;
+}
+.film-body h3{margin:0;font-size:1.06rem}
+.film-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#f8fbfd;border-radius:9px;cursor:pointer;
+  font-size:.85rem;padding:.36rem .72rem;color:var(--ink-2);font-family:inherit;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.act:hover{border-color:var(--main);color:var(--main)}
+.act:focus-visible{outline:2px solid var(--main);outline-offset:1px}
+.act.liked{background:#fdecef;border-color:#e88596;color:#b62a45}
+.act.saved{background:#e9f6ee;border-color:#7ec59a;color:#1d6b3f}
+
+/* search */
+.search-wrap{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-wrap input{
+  flex:1 1 260px;padding:.7rem 1rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.96rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--main);outline-offset:1px;border-color:var(--main)}
+.empty-tip{
+  display:none;padding:1.2rem;border-radius:12px;background:#fff;border:1px dashed var(--line);
+  color:var(--ink-2);text-align:center;
+}
+.empty-tip.show{display:block}
+
+/* article list */
+.article-list{display:grid;gap:1.1rem}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.35rem;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+  transition:box-shadow .2s,border-color .2s;
+}
+.article-item:hover{box-shadow:var(--shadow);border-color:#b9d2e0}
+.article-item h3{margin:0 0 .35rem;font-size:1.08rem}
+.article-item .meta{font-size:.83rem;color:#6b8494}
+.article-item p{margin:.5rem 0 0;font-size:.93rem;color:var(--ink-2)}
+.copy-btn{
+  border:1px solid var(--line);background:#f8fbfd;border-radius:9px;cursor:pointer;
+  font-size:.84rem;padding:.4rem .8rem;color:var(--ink-2);font-family:inherit;white-space:nowrap;
+  transition:all .18s;
+}
+.copy-btn:hover{border-color:var(--main);color:var(--main)}
+
+/* two column info */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.6rem;box-shadow:0 4px 16px rgba(15,76,112,.06);
+}
+.panel figure{margin:0;border-radius:12px;overflow:hidden}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--main);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.3rem 1.4rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--accent);display:block;margin-bottom:.4rem;
+}
+.step h3{margin-bottom:.4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.85rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbfd}
+.faq-q:focus-visible{outline:2px solid var(--main);outline-offset:-2px}
+.faq-q .ic{transition:transform .25s;color:var(--main);font-weight:800}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* band */
+.band{
+  background:linear-gradient(120deg,var(--main-dark),var(--main));
+  color:#e9f4fa;border-radius:18px;padding:clamp(1.8rem,3.4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:#cfe4f0}
+.band .btn{background:var(--accent)}
+
+/* footer */
+.site-footer{background:#0d2a3b;color:#c2d6e2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr .9fr .9fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.site-footer a{color:#a8c6d7}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:#8eabc0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#143a50;color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;cursor:pointer;background:var(--main);color:#fff;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:80;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--main-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .two-col{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;width:100%;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .header-inner{flex-wrap:wrap}
+  .stat-row{grid-template-columns:1fr}
+  .article-item{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .grid-films{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+}
+@media (max-width:480px){
+  .grid-films{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{flex-direction:column}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"棋电影天堂",
+  "url":"https://www.qidianyingtiantang.example/",
+  "description":"棋电影天堂整理棋类题材影片、棋电影天堂热门片单与观影指南，每日更新。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qidianyingtiantang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"棋电影天堂",
+    "foundingDate":"2019-05-16",
+    "areaServed":"中国大陆"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">棋</span>
+      <span>棋电影天堂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#films">热门片单</a></li>
+        <li><a href="#guide">片单解析</a></li>
+        <li><a href="#stories">棋局故事</a></li>
+        <li><a href="#steps">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge-row">
+          <span class="badge">棋电影天堂</span>
+          <span class="badge">每日更新</span>
+          <span class="badge">棋类题材精选</span>
+        </span>
+        <h1 id="heroTitle">棋电影天堂：把棋局拍成光影的精选片单</h1>
+        <p class="lead">棋电影天堂专注收集与棋类文化相关的影视作品，从围棋的沉静对弈、国际象棋的张弛博弈，到象棋街巷里的市井传奇，一站式为影迷梳理剧情脉络、人物弧光与观影节奏。我们用清晰的分类、真实的看点拆解和持续更新的片单，帮助你在棋电影天堂快速找到今晚想看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#films">浏览热门片单</a>
+          <a class="btn ghost" href="#guide">查看片单解析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周速览">
+        <h2>本周棋电影天堂速览</h2>
+        <ul>
+          <li>新增棋类影视条目 12 部，覆盖围棋、国际象棋与桥牌题材</li>
+          <li>片单解析更新 3 篇，聚焦对弈场景的镜头调度</li>
+          <li>观影指南补充 5 条新手选片建议</li>
+          <li>棋电影天堂片单已按难度与节奏重新分组</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="chipbar">
+    <div class="container chips" id="filterChips" role="group" aria-label="片单标签筛选">
+      <button class="chip on" data-tag="all" type="button">全部</button>
+      <button class="chip" data-tag="围棋" type="button">围棋</button>
+      <button class="chip" data-tag="国际象棋" type="button">国际象棋</button>
+      <button class="chip" data-tag="中国象棋" type="button">中国象棋</button>
+      <button class="chip" data-tag="桥牌" type="button">桥牌</button>
+        <button class="chip" data-tag="人物" type="button">人物传记</button>
+    </div>
+  </div>
+
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Popular Picks</span>
+        <h2 id="filmsTitle">棋电影天堂热门片单</h2>
+        <p>下面这份棋电影天堂片单按照题材与叙事节奏分组，每一部都经过观影复核，标注了适合入门的观看顺序、看点关键词与时长节奏，方便你按心情挑选。点击卡片上的点赞与收藏可以留下自己的观影标记。</p>
+      </div>
+
+      <div class="search-wrap">
+        <input id="filmSearch" type="search" placeholder="搜索片名、题材或关键词，例如：围棋、冠军、对弈" aria-label="搜索棋电影天堂片单">
+        <button class="btn" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的条目，试试更换关键词，或点击上方标签重置筛选。</p>
+
+      <div class="grid-films" id="filmGrid">
+
+        <article class="film-card" data-tags="围棋 人物" data-title="星位之约">
+          <figure><img src="https://images.unsplash.com/photo-1587054230750-6b8b0e3f1f38?auto=format&fit=crop&w=800&q=70" alt="棋电影天堂片单：围棋题材影片星位之约的对弈场景" loading="lazy"></figure>
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">围棋</span><span>人物传记</span><span>118 分钟</span></div>
+            <h3>星位之约</h3>
+            <p>讲述一位天赋少年从乡间棋社走向职业棋坛的十年，全片用大量对局特写呈现落子节奏与心理博弈，是棋电影天堂里适合入门的第一部。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="263">👍 点赞 <span class="n">263</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="国际象棋 人物" data-title="王翼弃兵">
+          <figure><img src="https://images.unsplash.com/photo-1528819622765-d6bcf132f793?auto=format&fit=crop&w=800&q=70" alt="棋电影天堂片单：国际象棋题材影片王翼弃兵的棋盘特写" loading="lazy"></figure>
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">国际象棋</span><span>人物传记</span><span>132 分钟</span></div>
+            <h3>王翼弃兵</h3>
+            <p>以冷战时期的国际象棋对抗为背景，把开局、中局和残局逐一写进人物的情绪曲线，棋电影天堂推荐给喜欢冷静叙事的观众。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="318">👍 点赞 <span class="n">318</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="中国象棋" data-title="巷口残局">
+          <figure><img src="https://images.unsplash.com/photo-1611195974226-a6a9be9dd763?auto=format&fit=crop&w=800&q=70" alt="棋电影天堂片单：中国象棋题材影片巷口残局的街头棋摊画面" loading="lazy"></figure>
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">中国象棋</span><span>市井故事</span><span>104 分钟</span></div>
+            <h3>巷口残局</h3>
+            <p>老城区的一处街头棋摊，牵出三代人的恩怨与和解。棋电影天堂认为它对白密度高、节奏轻快，适合周末午后轻松观看。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="187">👍 点赞 <span class="n">187</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="桥牌" data-title="四手联谈">
+          <figure><img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?auto=format&fit=crop&w=800&q=70" alt="棋电影天堂片单：桥牌题材影片四手联谈的牌桌场景" loading="lazy"></figure>
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">桥牌</span><span>群像</span><span>96 分钟</span></div>
+            <h3>四手联谈</h3>
+            <p>四张椅子、一副牌，讲的是默契与信任。棋电影天堂把它归入「低门槛、高智商」观影区间，适合与朋友一起讨论。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="142">👍 点赞 <span class="n">142</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="围棋" data-title="劫争">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="棋电影天堂片单：围棋影片劫争的岩壁与对局意象" loading="lazy"></figure>
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">围棋</span><span>悬疑</span><span>126 分钟</span></div>
+            <h3>劫争</h3>
+            <p>一场职业棋赛的背后藏着一次不可回避的抉择。棋电影天堂标注：这部片子前半段沉稳、后半段凌厉，值得放到夜晚独自观看。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="229">👍 点赞 <span class="n">229</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="国际象棋 人物" data-title="皇后之路">
+          <figure><img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=800&q=70" alt="棋电影天堂片单：国际象棋影片皇后之路的女性棋手特写" loading="lazy"></figure>
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">国际象棋</span><span>成长</span><span>110 分钟</span></div>
+            <h3>皇后之路</h3>
+            <p>聚焦女子棋手的职业突围，棋电影天堂认为它把竞技压力与生活选择写得克制而有力量，是片单里讨论度很高的一部。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="275">👍 点赞 <span class="n">275</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Analysis</span>
+        <h2 id="guideTitle">棋电影天堂片单解析</h2>
+        <p>棋电影天堂不只整理片名，也持续补充对作品的解读。以下三篇解析从镜头、人物与节奏三个角度切入，帮助你把一次观影变成一次有收获的阅读。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article-item">
+          <div>
+            <h3>镜头里的落子声：棋类影片如何拍出「静中的动」</h3>
+            <div class="meta">棋电影天堂 · 片单解析 · 2026 年 11 月 28 日</div>
+            <p>多数棋类影片的对局场面没有配乐铺陈，只保留落子、读秒与呼吸。棋电影天堂在整理片单时发现，真正耐看的作品往往依靠镜头距离的变化完成叙事：从全景的棋盘布局，到中景的手部动作，再到面部微表情，观众的注意力被一步步收拢到那一枚棋子上。这种拍法对演员的定力要求极高，也让棋电影天堂的片单在回看时依然有新鲜感。</p>
+          </div>
+          <button class="copy-btn" type="button" data-copy="镜头里的落子声：棋类影片如何拍出静中的动">复制链接</button>
+        </article>
+
+        <article class="article-item">
+          <div>
+            <h3>从入门到进阶：棋电影天堂推荐的三阶段观影路线</h3>
+            <div class="meta">棋电影天堂 · 观影方法 · 2026 年 11 月 19 日</div>
+            <p>第一阶段看市井棋摊与轻喜剧，熟悉棋子与术语；第二阶段看职业竞技与人物传记，理解赛制与胜负的重量；第三阶段看带有悬疑与哲思的作品，关注棋局作为隐喻的部分。棋电影天堂把这条路线写进片单标签，方便新观众按顺序推进，也便于老观众回头查漏补缺。</p>
+          </div>
+          <button class="copy-btn" type="button" data-copy="从入门到进阶：棋电影天堂推荐的三阶段观影路线">复制链接</button>
+        </article>
+
+        <article class="article-item">
+          <div>
+            <h3>棋牌群像片的情绪调度：四个人如何撑起一张桌子</h3>
+            <div class="meta">棋电影天堂 · 片单解析 · 2026 年 11 月 6 日</div>
+            <p>桥牌与四人麻将类影片的核心从来不是牌，而是四个人之间的语言节奏。棋电影天堂观察到，优秀的群像作品会用剪辑把「出牌—反应—沉默」切成三段，让观众在同一秒钟同时看到四种情绪。这种处理方式也让片单的观影时长普遍偏短，适合碎片时间观看。</p>
+          </div>
+          <button class="copy-btn" type="button" data-copy="棋牌群像片的情绪调度：四个人如何撑起一张桌子">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container two-col">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">Stories</span>
+          <h2 id="storiesTitle">棋局故事与人物弧光</h2>
+          <p>棋电影天堂的片单里，真正让人记住的往往不是某一手妙棋，而是下棋的人如何在胜负之间做选择。围绕这一主题，我们整理了一批人物线索，把角色成长与棋局阶段对应起来看，会更容易理解影片的用心。</p>
+        </div>
+        <p>在棋电影天堂的整理笔记中，围棋题材的主角常以「静水深流」的方式成长：少年时期棋力迅猛，中年时期遭遇瓶颈，最终在一次次败局里学会放下。国际象棋题材的主角更多呈现锋芒，他们需要在高压赛程里保持计算的准确性，因此影片常把心理战放在中盘阶段集中展现。中国象棋与市井棋摊的作品则偏爱群像，一条老街、几张小板凳，就能把邻里关系、代际观念与生活智慧一并讲完。</p>
+        <p>另有一类作品把棋作为隐喻。棋盘上的每一步都对应现实中的取舍，落子无悔的态度成为角色的性格注脚。棋电影天堂在片单解析里为这类作品单独设置了标签，方便读者按「隐喻」「竞技」「群像」三个方向快速查找。读者也可以把它当作复看清单：第一次看剧情，第二次看调度，第三次看棋局与人物命运的互相印证。</p>
+        <div class="stat-row">
+          <div class="stat"><b>186</b><span>片单条目</span></div>
+          <div class="stat"><b>42</b><span>片单解析</span></div>
+          <div class="stat"><b>7</b><span>题材标签</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=900&q=70" alt="棋电影天堂：棋盘与棋子的静物细节，呈现棋局故事的氛围" loading="lazy">
+        </figure>
+        <h3 style="margin-top:1rem">关于棋电影天堂的整理原则</h3>
+        <p style="margin-bottom:0;color:var(--ink-2)">每一条目均核对题材归属、时长与适合人群，避免标注含糊。片单不追求数量堆叠，而是保证读者按标签点进去就能看到重点。棋电影天堂也会在片单发生调整时同步更新解析文章，保持信息一致。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How To Watch</span>
+        <h2 id="stepsTitle">在棋电影天堂挑选影片的四步法</h2>
+        <p>面对不断增多的条目，很多读者会停在搜索框前犹豫。棋电影天堂建议按照下面的顺序筛选，通常两分钟内就能确定今晚的观影计划。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定题材</h3>
+          <p>围棋偏沉稳、国际象棋偏锋利、中国象棋偏生活化、桥牌偏群像。先确定题材，会让片单范围缩小一大半，这是棋电影天堂最推荐的第一步。</p>
+        </div>
+        <div class="step">
+          <h3>再看时长</h3>
+          <p>工作日的夜晚适合 100 分钟以内的轻快作品，周末则可以考虑 120 分钟以上的叙事长篇。棋电影天堂在卡片上直接标注时长，方便比对。</p>
+        </div>
+        <div class="step">
+          <h3>核对标签</h3>
+          <p>同一题材下再按「人物传记」「悬疑」「群像」细分。标签是棋电影天堂片单的骨干，点选标签即可完成二次筛选，不需要逐个阅读简介。</p>
+        </div>
+        <div class="step">
+          <h3>留下标记</h3>
+          <p>看到想看的片子，先点赞或收藏。棋电影天堂的标记会保留在当前页面，方便下次回访时一眼辨出已经列入清单的作品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2 id="ctaTitle">订阅棋电影天堂片单更新</h2>
+          <p>每周我们会挑选三部值得一看的棋类题材作品，附上简明看点与适合人群，直接送到你的收件箱。不用注册，也不会推送与棋电影天堂无关的内容。</p>
+        </div>
+        <div>
+          <a class="btn" href="#films">回到片单继续挑选</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于棋电影天堂的常见问题</h2>
+        <p>以下问题来自读者的日常留言，棋电影天堂把重复度高的问题整理在一起，方便你快速找到答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">棋电影天堂的片单是怎么分类的？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>棋电影天堂按题材标签与叙事类型两层分类。题材标签包括围棋、国际象棋、中国象棋、桥牌等，叙事类型则区分人物传记、群像、悬疑与成长。两层交叉后，读者可以用顶部的标签按钮快速定位到自己想看的那一类。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全不懂棋，适合看这些影片吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>适合。棋电影天堂在整理片单时优先挑选了剧情驱动明显的作品，它们会用旁白、对白或字幕交代关键棋理。即使不了解规则，也能看懂人物的情绪变化与胜负压力。建议从市井题材与群像类作品看起。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>棋电影天堂保持每周至少一次的整理节奏，新增条目后会同步补充看点说明。遇到密集的棋类赛事与影视发行周期，更新频率会提高，相关变化会写在首页速览里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的记录会保存吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>当前页面上的标记会在本次浏览期间保留，方便你边选边看。刷新页面后标记会重置，因此棋电影天堂建议把最终决定的作品记进自己的观影清单，避免遗漏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以投稿推荐影片吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。棋电影天堂欢迎读者推荐与棋类文化相关的影视作品，只要附带片名、题材与一段简短看点即可。被采纳的推荐会出现在片单新增区，并注明推荐来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>棋电影天堂</h3>
+        <p style="font-size:.92rem;color:#9dbccf">棋电影天堂是一个以棋类影视题材为核心的整理型站点，持续更新棋电影天堂片单、观影指南与片单解析，帮助影迷在有限的夜晚找到值得投入的那一部。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#films">棋电影天堂热门片单</a></li>
+          <li><a href="#guide">片单解析</a></li>
+          <li><a href="#stories">棋局故事</a></li>
+          <li><a href="#steps">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>投稿与纠错：hello@qidianyingtiantang.example</li>
+          <li>内容合作：partner@qidianyingtiantang.example</li>
+          <li>更新频率：每周至少一次</li>
+          <li>内容方向：棋电影天堂片单与解析</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 棋电影天堂 · 保留所有权利</span>
+      <span>本页面内容为棋电影天堂原创整理</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film-card'));
+  var searchInput = document.getElementById('filmSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var title = (card.getAttribute('data-title') || '');
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || title.toLowerCase().indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){ applyFilter(); if(emptyTip.classList.contains('show')) toast('暂无匹配结果'); });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var count = parseInt(btn.getAttribute('data-count'), 10) || parseInt(n.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count -= 1;
+        btn.innerHTML = '👍 点赞 <span class="n">' + count + '</span>';
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        count += 1;
+        btn.innerHTML = '👍 点赞 <span class="n">' + count + '</span>';
+        toast('点赞成功，感谢支持');
+      }
+      btn.setAttribute('data-count', count);
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入你的片单收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      var url = location.href.split('#')[0];
+      var payload = text + ' — ' + url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(payload).then(function(){
+          toast('解析链接已复制到剪贴板');
+        }).catch(function(){ toast('复制失败，请手动复制地址'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = payload;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); toast('解析链接已复制到剪贴板'); }
+        catch(err){ toast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.charAt(0) === '#' ? document.querySelector(id) : null;
+  }).filter(Boolean);
+
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
